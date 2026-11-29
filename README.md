@@ -22,7 +22,10 @@ This dataset contains 50.000 records, with 13  columns as multiple dimensions. T
 |timestamp     |The interaction date           |Date  |
 |query_type    |Customer inquiries            |Object|
 |handled_by    |AI chatbot or human agent     |Object|
-|response_time_min| Duration taken for interaction | Float|
+|response_time_min| Duration taken for interaction |Float|
+|resolution_status| Resolved, Escalated and Pending|Object|
+|customer_sentiment|Score of customer emotional intonation|Float|
+|customer_satisfaction|Rating ranged 1 - 5|Interger|
 
 
 
