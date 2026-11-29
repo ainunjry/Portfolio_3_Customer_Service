@@ -29,8 +29,21 @@ This dataset contains 50.000 records, with 13  columns as multiple dimensions. T
 |interaction_cost_usd|Operational cost in USD|Float|
 |customer_id|Customer identifier|Object|
 |region|States in U.S|Object|
-|device_type|Type:Mobile,Desktop and Tablet|Object|
+|device_type|Type: Mobile, Desktop and Tablet|Object|
 |follow_up_required|Boolean: TRUE or FALSE|Object|
+
+### Data Sources
+The dataset was entitled customer_service_interactions.csv, retrived from www.kaggle.com, with link : https://www.kaggle.com/datasets/zadafiyabhrami/customer-service-ineraction-dataset?resource=download.
+
+## Tools
+- Google - Colab
+- [Click here to view G-Colab](https://github.com/ainunjry/Tools_Portfolio_3_Customer_Service_Performance/blob/main/C_S_T_Performance_Analysis.ipynb)
+- Structure Query Language XAMPP phpmyadmin
+- [Click here to view the queries](
+- Tableau Visualization
+- [Click here to view the dashboard](https://github.com/ainunjry/Tools_Portfolio_3_Customer_Service_Performance/blob/main/Portfolio_3r.gif)
+
+  
 
 
 
