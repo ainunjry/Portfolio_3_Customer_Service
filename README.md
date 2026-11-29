@@ -32,8 +32,8 @@ This dataset contains 50.000 records, with 13  columns as multiple dimensions. T
 |device_type|Type: Mobile, Desktop and Tablet|Object|
 |follow_up_required|Boolean: TRUE or FALSE|Object|
 
-### Data Sources
-The dataset was entitled customer_service_interactions.csv, retrived from www.kaggle.com, with link : https://www.kaggle.com/datasets/zadafiyabhrami/customer-service-ineraction-dataset?resource=download.
+#### Data Sources
+The dataset was entitled customer_service_interactions.csv, retrived from www.kaggle.com.
 
 ## Tools
 - Google - Colab
