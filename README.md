@@ -15,3 +15,6 @@ This dataset was designed to evaluate customer service performance and the effec
 This dataset contains 50.000 records, with 13  columns as multiple dimensions. This analysis aims to identify service efficiency gaps and provide insights to enhance  customer experience and operational effectiveness.
 
 #### Column informations
+
+|Column|Description|Business Relevance|
+|interaction_id|Identifier for each interaction|Tracking|
