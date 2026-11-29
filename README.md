@@ -37,11 +37,14 @@ The dataset was entitled customer_service_interactions.csv, retrived from www.ka
 
 ## Tools
 - Google - Colab
-- [Click here to view G-Colab](https://github.com/ainunjry/Tools_Portfolio_3_Customer_Service_Performance/blob/main/C_S_T_Performance_Analysis.ipynb)
+  [Click here to view G-Colab](https://github.com/ainunjry/Tools_Portfolio_3_Customer_Service_Performance/blob/main/C_S_T_Performance_Analysis.ipynb)
 - Structure Query Language XAMPP phpmyadmin
-- [Click here to view the queries](
+  [Click here to view the queries](
 - Tableau Visualization
-- [Click here to view the dashboard](https://github.com/ainunjry/Tools_Portfolio_3_Customer_Service_Performance/blob/main/Portfolio_3r.gif)
+  [Click here to view the dashboard](https://github.com/ainunjry/Tools_Portfolio_3_Customer_Service_Performance/blob/main/Portfolio_3r.gif)
+
+## Business Questions
+
 
   
 
