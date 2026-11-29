@@ -1,14 +1,14 @@
 # How efficient was AI-powered customer service compared to human customer service agents in terms of service time (minutes) during the first half of 2024?
 
-# Content
+## Content
 
-# Business Understanding
+## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
 - The interaction cost effeciency handled by AI chatbot compared to human agent.
 - How customer sentiment corresponds to customer satisfaction.
 - The metric of response time and the correlation with interaction costs.
 
-# About the dataset
+## About the dataset
 
 
 #### Data descriptions
@@ -26,6 +26,11 @@ This dataset contains 50.000 records, with 13  columns as multiple dimensions. T
 |resolution_status| Resolved, Escalated and Pending|Object|
 |customer_sentiment|Score of customer emotional intonation|Float|
 |customer_satisfaction|Rating ranged 1 - 5|Interger|
+|interaction_cost_usd|Operational cost in USD|Float|
+|customer_id|Customer identifier|Object|
+|region|States in U.S|Object|
+|device_type|Type:Mobile,Desktop and Tablet|Object|
+|follow_up_required|Boolean: TRUE or FALSE|Object|
 
 
 
