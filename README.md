@@ -16,5 +16,7 @@ This dataset contains 50.000 records, with 13  columns as multiple dimensions. T
 
 #### Column informations
 
-|Column|Description|Business Relevance|
-|interaction_id|Identifier for each interaction|Tracking|
+|Column        | Description| Data Type| 
+|--------------|-----------|---------|
+|interaction_id|Identifier for each interaction|Object|
+|timestamp     |The interaction date           |Date  |
