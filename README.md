@@ -44,6 +44,20 @@ The dataset was entitled customer_service_interactions.csv, retrived from www.ka
   [Click here to view the dashboard](https://github.com/ainunjry/Tools_Portfolio_3_Customer_Service_Performance/blob/main/Portfolio_3r.gif)
 
 ## Business Questions
+1. How did average response time differ between AI and human agents?
+2. How did customer sentiment vary between AI and human interactions?
+3. How did average response time differ between AI and human agents?
+4. Which query types took the longest time to handle for AI and human agents?
+5. Was faster service associated with higher customer satisfaction?
+6. How often did AI and human agents require customer follow-ups?
+7. How did average interaction costs differ between AI and human agents?
+8. Which device type was associated with longer response times?
+9. Which query types generated the highest operational costs?
+10. Which query types should be prioritized for human intervention?
+11. Which query types had the highest unresolved interaction rates for AI and human agents?
+12. Did lower interaction costs correspond to higher resolution rates?
+
+### Data Cleaning
 
 
   
