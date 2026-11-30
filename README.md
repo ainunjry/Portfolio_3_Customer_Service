@@ -614,7 +614,8 @@ group_4
 #### Business questions No. 9 - 10
 ---
 
-****9.Which query types generated the highest operational costs?***
+****9.Which query types generated the highest operational costs?****
+
 ****10.Which query types should be prioritized for human intervention?****
 
 ***Identfying interaction volume, average response time, and total interaction cost grouped by handled by and query types.***
@@ -634,12 +635,12 @@ Group_5
 
 ****Interpretation :****
 
-****" Which query types generated the highest operational costs? "****
+- " Which query types generated the highest operational costs? "
     - The product information query type handled by AI ($2603) chatbot generated
     the highest operational costs ,on the other hand ,the billing questions
     type ($6240) generated the highest spent handled by human agent.
 
-****" Which query types should be prioritized for human intervention? "****
+- " Which query types should be prioritized for human intervention? "
     - The query type took the longer time on average for 7.1 minutes
     and spent the higher cost around  $6240  was billing questions,
     Human must systemize billing question structure
