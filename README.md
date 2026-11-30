@@ -64,6 +64,20 @@ The dataset was entitled customer_service_interactions.csv, retrived from www.ka
 
 ### Data Cleaning
 
+***Installing Pandas & Matplotlib.***
+***Importing some libraries.***
+````python
+!pip install pandas
+!pip install matplotlib
+import pandas as pd
+import numpy as np
+import seaborn as sns
+import matplotlib.pyplot as plt
+from scipy import stats
+````
+
+
+
 
   
 
