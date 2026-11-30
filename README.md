@@ -6,7 +6,7 @@
 - [Tools](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-sources)
 - [Business Questions](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions)
 - [Data Cleaning](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-cleaning)
-- [EDA-Correlation]
+- [EDA-Correlation](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---correlation)
 
 ## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
@@ -126,7 +126,18 @@ df1.duplicated().sum()
 np.int64(0)
 
 
-#### Exploratory Data Analysis - Correlation.
+#### Exploratory Data Analysis - Correlation
+
+***Identifying multi-column-correlation by query types.***
+````python
+group=df1.groupby('query_type'[['response_time_min','customer_sentiment','customer_satisfaction','interaction_cost_usd']].corr()
+group
+````
+- Output :
+
+![Corr](
+
+
 
 
 
