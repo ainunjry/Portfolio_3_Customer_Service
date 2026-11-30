@@ -63,6 +63,8 @@ The dataset was entitled customer_service_interactions.csv, retrived from www.ka
 11. Which query types had the highest unresolved interaction rates for AI and human agents?
 12. Did lower interaction costs correspond to higher resolution rates?
 
+[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
+
 ### Data Cleaning
 
 ***Installing Pandas & Matplotlib.***
@@ -151,6 +153,8 @@ print(f'Correlation = {pearson_coef}, \n p_value = {p_value}')
 - Relationship between response_time_min and Interaction_cost_usd columns had stronger correlation
 across all columns above, grouped by either in one or two columns.
 It appeared strong correlation (r = 0,636) and weak evidence that they are significantly strong (p_value = 0.0).
+
+[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
 
 #### Exploratory Data Analysis - Statistic
 
@@ -294,6 +298,9 @@ plt.show()
 - Interaction_cost_usd had two-sub population data as visualized by KDE plot chart, its data distribution
  was normal ( -0.012433533046352729 ), the mean and median were similar ( 5,04 and 5,02) that represented a view of    typical interaction_cost_usd. Based on the standard deviation (2.50491) and coefficient of variation (49.87%),
  the data'd shown dispersion around the mean.
+
+
+[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
 
 
 ****Outliers****
