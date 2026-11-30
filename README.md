@@ -18,7 +18,7 @@ This dataset was designed to evaluate customer service performance and the effec
 
 
 #### Data descriptions
-This dataset contains 50.000 records, with 13  columns as multiple dimensions. This analysis aims to identify service efficiency gaps and provide insights to enhance  customer experience and operational effectiveness.
+This dataset contains 10.000 records, with 13  columns as multiple dimensions. This analysis aims to identify service efficiency gaps and provide insights to enhance  customer experience and operational effectiveness.
 
 #### Column informations
 
@@ -304,6 +304,115 @@ plt.show()
 
 
 ****Outliers****
+
+***Creating function to identify outliers.***
+````python
+def outliers_cs (c,d):
+  Q1 = c[d].quantile(0.25)
+  Q3 = c[d].quantile(0.75)
+  IQR = Q3 - Q1
+  Lower = Q1 - (1.5 * Q1)
+  Upper = Q3 + (1.5 * Q3)
+
+  out = c[d][(c[d]<Lower) | (c[d]>Upper)]
+  No_out = c[d][(c[d]>=Lower) & (c[d]<=Upper)]
+
+  print(f'Quartile_1 : {Q1}')
+  print(f'Quartile_3 : {Q3}')
+  print(f'Lower : {Lower}')
+  print(f'Upper : {Upper}')
+  print(f'Number of outliers : {len(out)}')
+  print(f'Outliers : {out}')
+  print(f'Number of No_outliers : {len(No_out)}')
+  print(f'No outliers found : {No_out}')
+````
+
+***Identifying Outliers: customer_satisfaction-column.***
+
+````python
+outliers_cs(df1,'customer_satisfaction')
+````
+
+- Output :
+   - Quartile_1 : 3.0
+   - Quartile_3 : 4.0
+   - Lower : -1.5
+   - Upper : 10.0
+   - Number of outliers : 0
+   - Outliers : Series([], Name: customer_satisfaction, dtype: int64)
+   - Number of No_outliers : 10000
+   - No outliers found :
+   - 0       3
+   - 1       4
+   - 2       2
+   - 3       3
+   - 4       2
+   -  ..
+   - 9995    3
+   - 9996    5
+   - 9997    4
+   - 9998    4
+   - 9999    4
+   - Name: customer_satisfaction, Length: 10000, dtype: int64
+
+***Identifying response_time_min-column outliers.***
+
+````python
+outliers_cs(df1,'response_time_min')
+````
+
+- Output :
+    - Quartile_1 : 1.45
+    - Quartile_3 : 7.0725
+    - Lower : -0.7249999999999999
+    - Upper : 17.68125
+    - Number of outliers : 0
+    - Outliers : Series([], Name: response_time_min, dtype: float64)
+    - Number of No_outliers : 10000
+    - No outliers found :
+    - 0        1.88
+    - 1        1.09
+    - 2        1.13
+    - 3        1.12
+    - 4        9.85
+    -   ...  
+    - 9995     3.65
+    - 9996    10.07
+    - 9997     1.89
+    - 9998     1.68
+    - 9999     6.00
+    - Name: response_time_min, Length: 10000, dtype: float64
+
+****Interpretation :****
+- From the quartile calculation above, it suggested that none of outliers found in response_time_min
+and customer_satisfaction column.
+
+
+***Creating bins and labels to group response_time column & identifying the min and max values.***
+
+````python
+res = np.linspace(min(df1['response_time_min']),max(df1['response_time_min']),6)
+menit = [0.2,1.6,4.1,8.6,13.1,17.5]
+labels = ['Quick','Brief','Moderate','Extended','Intensive']
+print(menit)
+print(labels)
+````
+
+- Output :
+   - [0.2, 1.6, 4.1, 8.6, 13.1, 17.5]
+   - ['Quick', 'Brief', 'Moderate', 'Extended', 'Intensive']
+
+***Applying bins and labels to create new column.***
+  
+````python 
+df1['response_time_group'] = pd.cut(df1['response_time_min'],
+                  bins = menit,
+                  labels = labels,
+                  include_lowest = True)
+````
+
+
+
 
 
 
