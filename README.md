@@ -198,7 +198,7 @@ plt.show()
     Based on standard deviation (3.48), the data generated dispersion around the mean (4.30).
 
 
-***Custumer_sentiment-column-statistic & visualizing data distribution by KDE Plot.***
+***Custumer_sentiment-column & visualizing data distribution by KDE Plot.***
 ````python
 service(df1,'customer_sentiment')
 ````
@@ -230,7 +230,7 @@ The standard deviation (0.296) indicated the data points widely dispersed from t
 some points suggested negative values.
 
 
-***Customer_satisfaction-column-statistic & visualizing data distribution by KDE Plot.***
+***Customer_satisfaction-column & visualizing data distribution by KDE Plot.***
 
 ````python
 service(df1,'customer_satisfaction')
@@ -261,6 +261,42 @@ plt.show()
 ****Interpretation :****
 - Customer_satisfaction data distribution indicated normal (-0.3176336089669885), it had five sub-population-data
 ranged from 1 - 5, therefore a high standard deviation (1.008) suggested that the data exhibited considerable variability around the mean.
+
+
+***Interaction_cost_usd-column & visualizing data distribution by KDE Plot.***
+````python
+service(df1,'interaction_cost_usd')
+````
+
+- Output :
+   - Median : 5.04, 
+   - Mean : 5.022155000000001, 
+   - Standard Deviasi : 2.504917696700177, 
+   - Skewness : -0.012433533046352729, 
+   - Coefficient of Variation : 49.87734740764028
+ 
+````python
+plt.figure(figsize=(4,4))
+sns.kdeplot(data = df1, x='interaction_cost_usd', fill=True, color ='blue')
+plt.title('Data distribution of interaction cost')
+plt.xlabel('interaction cost')
+plt.show()
+````
+
+
+- Output :
+
+
+![KDE_Interaction cost](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/KDE_COST.png)
+
+
+****Interpretation****
+- Interaction_cost_usd had two-sub population data as visualized by KDE plot chart, its data distribution
+ was normal ( -0.012433533046352729 ), the mean and median were similar ( 5,04 and 5,02) that represented a view of    typical interaction_cost_usd. Based on the standard deviation (2.50491) and coefficient of variation (49.87%),
+ the data'd shown dispersion around the mean.
+
+
+****Outliers****
 
 
 
