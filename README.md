@@ -147,8 +147,8 @@ print(f'Correlation = {pearson_coef}, \n p_value = {p_value}')
    - Correlation = 0.6367555127131183, 
    - p_value = 0.0
 
-****Interpretaion****
-Relationship between response_time_min and Interaction_cost_usd columns had stronger correlation
+****Interpretasion****
+- Relationship between response_time_min and Interaction_cost_usd columns had stronger correlation
 across all columns above, grouped by either in one or two columns.
 It appeared strong correlation (r = 0,636) and weak evidence that they are significantly strong (p_value = 0.0)
 
