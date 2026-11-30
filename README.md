@@ -6,6 +6,7 @@
 - [Tools](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-sources)
 - [Business Questions](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions)
 - [Data Cleaning](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-cleaning)
+- [EDA-Correlation]
 
 ## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
@@ -97,6 +98,37 @@ df.isnull().sum()
 - Output:
   
   dtype: int64
+
+***Creating another variable dataframe***
+````python
+df1 = df.copy()
+df1.head(2)
+````
+
+***Transforming timestamp into yyyy-mm-dd***
+````python
+df1['timestamp'] = pd.to_datetime(df1['timestamp']).dt.strftime('%Y-%m-%d')
+df1['timestamp'] = pd.to_datetime(df1['timestamp'])
+df1['timestamp'] = df1['timestamp'].dt.to_period('D')
+````
+
+***Identifying unique values.***
+````python
+df1['region'].unique()
+````
+
+***Identifying duplicated rows.***
+````python
+df1.duplicated().sum()
+````
+- Output:
+
+np.int64(0)
+
+
+####Exploratory Data Analysis - CORRELATION
+
+
 
 
 
