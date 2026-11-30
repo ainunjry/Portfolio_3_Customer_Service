@@ -12,6 +12,7 @@
 - [Business Question no. 3, 4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-3-4--5)
 - [Business Question no.6](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no6)
 - [Business Question no.7-8](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-7---8)
+- [Business Question no.9-10](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions-no-9---10)
 
 ## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
@@ -607,8 +608,47 @@ group_4
    average response time handled by human agent generated
    from  billing queston with desktop device for 7.5 minutes.
 
+  [Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
 
-#### Business Questions No. 9 - 10
+
+#### Business questions No. 9 - 10
+
+****9.Which query types generated the highest operational costs?***
+****10.Which query types should be prioritized for human intervention?****
+
+***Identfying interaction volume, average response time, and total interaction cost grouped by handled by and query types.***
+
+````python
+Group_5 = df1.groupby(['handled_by','query_type']).agg({'interaction_id':'count',
+                                                        'response_time_min':'mean',
+                                                        'interaction_cost_usd':'sum'}).reset_index()
+Group_5
+````
+
+- Output :
+
+
+![BQ.9-10](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ.9-10.png)
+
+
+****Interpretation :****
+
+****" Which query types generated the highest operational costs? "****
+    - The product information query type handled by AI ($2603) chatbot  generated
+    the highest operational costs ,on the other hand ,the billing questions
+    type ($6240) generated the highest spent handled by human agent.
+
+****" Which query types should be prioritized for human intervention? "****
+    - The query type took the longer time on average for 7.1 minutes
+    and spent the higher cost around  $6240  was billing questions,
+    Human must systemize billing question structure
+    to reduce the duration and cost.
+
+
+[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
+
+
+
 
 
 
