@@ -147,10 +147,59 @@ print(f'Correlation = {pearson_coef}, \n p_value = {p_value}')
    - Correlation = 0.6367555127131183, 
    - p_value = 0.0
 
-****Interpretasion****
+****Interpretation****
 - Relationship between response_time_min and Interaction_cost_usd columns had stronger correlation
 across all columns above, grouped by either in one or two columns.
-It appeared strong correlation (r = 0,636) and weak evidence that they are significantly strong (p_value = 0.0)
+It appeared strong correlation (r = 0,636) and weak evidence that they are significantly strong (p_value = 0.0).
+
+#### Exploratory Data Analysis - Statistic
+
+***Creating function to measure statistic.***
+````python
+def service(a,b):
+  md = a[b].median()
+  me = a[b].mean()
+  std = a[b].std()
+  sk = a[b].skew()
+  cv = (std/me)*100
+
+  print(f'Median : {md}, \n Mean : {me}, \n Standard Deviasi : {std}, \n Skewness : {sk}, \n Coefficient of Variation : {cv}')
+````
+
+***Displaying statistic : response_time_min column***
+````python
+service(df1,'response_time_min')
+````
+- Output:
+   - Median : 2.55, 
+   - Mean : 4.302933, 
+   - Standard Deviasi : 3.4822492664233904, 
+   - Skewness : 0.7931080576952825, 
+   - Coefficient of Variation : 80.92734110485546
+
+***Visualizing data distribution by KDE Plot.***
+````python
+plt.figure(figsize=(4,4))
+sns.kdeplot(data=df1,x ='response_time_min',fill=True, color='brown')
+plt.title('Data Distribution of Respond Time in minutes')
+plt.xlabel('response_time_min')
+plt.show()
+````
+
+- Output :
+
+
+![KDE_response_time](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/KDE_RESPONSE.png)
+
+****Interpretation****
+- Response_time_min column had moderately reght skewed data distribution, the mean response_time
+    of 4,30 is higher than median (2,55), largely due to small group of high values in minutes, they are over 15 minutes,
+    therefore the median provided representative view of typical response_time in minutes.
+    Based on standard deviation (3.48), the data generated dispersion around the mean (4.30)
+
+  
+
+
 
 
 
