@@ -439,7 +439,7 @@ def res_time(g):
 [Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
 
 
-#### Business question no.1-2
+#### Business question no. 1-2
 ---
 
 ****1. How did average response time differ between AI and human agents?****
@@ -474,7 +474,7 @@ suggested the AI chatbot average rate lower than 1.6 minutes , contrast with hum
    - Customer sentiment unresolved and resolved inquiries handled by AI Chatbot averaged lower at 0.30 than Human agent at over 0.38.
 
 
-#### Business question no.3, 4 & 5
+#### Business question no. 3, 4 & 5
 ---
 3. How did customer satisfaction differ between AI and human agents?
 4. Which query types took the longest time to handle for AI and human agents?
@@ -532,7 +532,7 @@ np.round(pd.crosstab(df1['handled_by'],df1['follow_up_required'],normalize = 'in
 follow ups roughly 61% , the volume that either AI chatbot and Human agent needed folloe ups was relatively similar at 19%.
 
 
-#### Business question no.7 - 8
+#### Business question no. 7 - 8
 ---
 
 7. How did average interaction costs differ between AI and human agents?
@@ -582,7 +582,33 @@ It was substantially related to average interaction cost, interactions handled b
 at $3, over two times lower than human agent at around $6.5 - $7.
 
 
-****8. Which service channel or device type was associated with longer response times?****
+****8. Which device type was associated with longer response times?****
+
+***Identifying average response time, interaction volume, and total interaction cost grouped by handled by, device and query types.***
+
+````python
+group_4 = df1.groupby(['handled_by','device_type','query_type']).agg({'response_time_min':'mean',
+                                                                      'interaction_id':'count',
+                                                                       'interaction_cost_usd':'sum'}).rename(columns={'response_time_min':'resp_tm_m',
+                                                                                                                     'interaction_id':'Interaction',
+                                                                                                                     'interaction_cost_usd':'Intrc_cost'}).reset_index('handled_by')
+group_4
+````
+
+- Output :
+
+![BQ8](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ8.png)
+
+
+****Interpretation :****
+- The Billing question with mobile device recorded the longest average response time
+   handled by AI chatbot  for  1.5 minutes, and interaction with the longest
+   average response time handled by human agent generated
+   from  billing queston with desktop device for 7.5 minutes.
+
+
+#### Business Questions No. 9 - 10
+
 
 
 
