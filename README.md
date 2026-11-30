@@ -8,9 +8,10 @@
 - [Data Cleaning](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-cleaning)
 - [EDA-Correlation](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---correlation)
 - [EDA-Statistic and Data Distribution](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---statistic)
-- [Business Question no.1-2]( https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no1-2)
-- [Business Question no.3, 4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no3-4--5)
-- [Business Question no.7-8](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no7---8)
+- [Business Question no. 1-2](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-1-2)
+- [Business Question no. 3, 4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-3-4--5)
+- [Business Question no.6](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no6)
+- [Business Question no.7-8](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-7---8)
 
 ## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
@@ -491,7 +492,7 @@ group2
 - Output :
 
 
-[BQ.3,4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ.3-4-5.png)
+![BQ.3,4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ.3-4-5.png)
 
 
 ****Interpretation :****
