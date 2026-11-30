@@ -128,7 +128,7 @@ np.int64(0)
 
 #### Exploratory Data Analysis - Correlation
 
-***Identifying multi-column-correlation by query types.***
+***Identifying multi-column-correlation multi-columns by query types.***
 ````python
 group=df1.groupby('query_type'[['response_time_min','customer_sentiment','customer_satisfaction','interaction_cost_usd']].corr()
 group
