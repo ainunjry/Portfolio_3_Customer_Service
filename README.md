@@ -65,7 +65,7 @@ The dataset was entitled customer_service_interactions.csv, retrived from www.ka
 ### Data Cleaning
 
 ***Installing Pandas & Matplotlib.***
-***Importing some libraries.***
+***& importing some libraries.***
 ````python
 !pip install pandas
 !pip install matplotlib
@@ -76,6 +76,27 @@ import matplotlib.pyplot as plt
 from scipy import stats
 ````
 
+***Creating dataframe variable & displaying first five rows.***
+````python
+df = pd.read_excel('customer service interactions.xlsx')
+f = pd.DataFrame(df)
+df.head()
+````
+
+***Dsplaying columns, data type, size and statistic.***
+````python
+df.info()
+df.shape
+df.describe(include='all')
+````
+
+***Identifying missing values.***
+````python
+df.isnull().sum()
+````
+- Output:
+  
+  dtype: int64
 
 
 
