@@ -130,12 +130,28 @@ np.int64(0)
 
 ***Identifying multi-column-correlation multi-columns by query types.***
 ````python
-group=df1.groupby('query_type'[['response_time_min','customer_sentiment','customer_satisfaction','interaction_cost_usd']].corr()
+group = df1.groupby('query_type')[['response_time_min','customer_sentiment','customer_satisfaction','interaction_cost_usd']].corr()
 group
 ````
 - Output :
 
-![Corr](
+![Corr](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/CORR_GROUPBY.png)
+
+***Measuring evidence strength and  significant correlation.***
+````python
+pearson_coef,p_value = stats.pearsonr(df1['response_time_min'],df1['interaction_cost_usd'])
+print(f'Correlation = {pearson_coef}, \n p_value = {p_value}')
+````
+- Output :
+
+   - Correlation = 0.6367555127131183, 
+   - p_value = 0.0
+
+****Interpretaion****
+Relationship between response_time_min and Interaction_cost_usd columns had stronger correlation
+across all columns above, grouped by either in one or two columns.
+It appeared strong correlation (r = 0,636) and weak evidence that they are significantly strong (p_value = 0.0)
+
 
 
 
