@@ -147,7 +147,7 @@ print(f'Correlation = {pearson_coef}, \n p_value = {p_value}')
    - Correlation = 0.6367555127131183, 
    - p_value = 0.0
 
-****Interpretation****
+****Interpretation :****
 - Relationship between response_time_min and Interaction_cost_usd columns had stronger correlation
 across all columns above, grouped by either in one or two columns.
 It appeared strong correlation (r = 0,636) and weak evidence that they are significantly strong (p_value = 0.0).
@@ -191,11 +191,79 @@ plt.show()
 
 ![KDE_response_time](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/KDE_RESPONSE.png)
 
-****Interpretation****
+****Interpretation :****
 - Response_time_min column had moderately reght skewed data distribution, the mean response_time
     of 4,30 is higher than median (2,55), largely due to small group of high values in minutes, they are over 15 minutes,
     therefore the median provided representative view of typical response_time in minutes.
-    Based on standard deviation (3.48), the data generated dispersion around the mean (4.30)
+    Based on standard deviation (3.48), the data generated dispersion around the mean (4.30).
+
+
+***Custumer_sentiment-column-statistic & visualizing data distribution by KDE Plot.***
+````python
+service(df1,'customer_sentiment')
+````
+- Output :
+  - Median : 0.35, 
+  - Mean : 0.350261, 
+  - Standard Deviasi : 0.29651676866310045, 
+  - Skewness : -0.09762720700895951, 
+  - Coefficient of Variation : 84.65594761138135
+
+````python
+plt.figure(figsize=(4,4))
+sns.kdeplot(data=df1,x='customer_sentiment', fill=True,color='orange')
+plt.title('Data Distribution of Customer sentiment')
+plt.xlabel('customer sentiment')
+plt.show()
+````
+
+
+Output :
+
+![KDE_C-Sentiment](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/KDE_SENTIMENT.png)
+
+
+****Interpretation :****
+- Customer_sentiment data distribution was normal, the chart visualized bell-shaped curve, with
+skewness ( -0.09762720700895951)  between -0,5 and 0,5 , moreover the median was similar with the mean.
+The standard deviation (0.296) indicated the data points widely dispersed from the mean (0.35),
+some points suggested negative values.
+
+
+***Customer_satisfaction-column-statistic & visualizing data distribution by KDE Plot.***
+
+````python
+service(df1,'customer_satisfaction')
+````
+
+- Output :
+   - Median : 3.0, 
+   - Mean : 3.2863, 
+   - Standard Deviasi : 1.0085802067278677, 
+   - Skewness : -0.3176336089669885, 
+   - Coefficient of Variation : 30.690448429171642
+
+````python
+plt.figure(figsize=(4,4))
+sns.kdeplot(data=df1,x ='customer_satisfaction',fill=True, color='green')
+plt.title('Data Distribution of customer satisfaction')
+plt.xlabel('customer satisfaction')
+plt.show()
+````
+
+
+- Output :
+
+
+![Kde_c_satisfaction](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/KDE_SATISFACTION.png)
+
+
+****Interpretation :****
+- Customer_satisfaction data distribution indicated normal (-0.3176336089669885), it had five sub-population-data
+ranged from 1 - 5, therefore a high standard deviation (1.008) suggested that the data exhibited considerable variability around the mean.
+
+
+
 
   
 
