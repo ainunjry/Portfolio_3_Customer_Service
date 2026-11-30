@@ -7,6 +7,9 @@
 - [Business Questions](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions)
 - [Data Cleaning](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-cleaning)
 - [EDA-Correlation](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---correlation)
+- [EDA-Statistic](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---statistic)
+- [Business Question no.1-2]( https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no1-2)
+
 
 ## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
@@ -463,13 +466,14 @@ group1
 ****Interpretation :
 
 - "How did average response time differ between AI and human agents?"
-- Average response time handled by AI Chatbot differed significantly with human agent, the table above
+   - Average response time handled by AI Chatbot differed significantly with human agent, the table above
 suggested the AI chatbot average rate lower than 1.6 minutes , contrast with human agent at over 6 minutes.
 
 - "How did customer sentiment vary between AI and human interactions?"
-- Customer sentiment unresolved and resolved inquiries handled by AI Chatbot averaged lower at 0.30 than Human agent at over 0.38.
+   - Customer sentiment unresolved and resolved inquiries handled by AI Chatbot averaged lower at 0.30 than Human agent at over 0.38.
 
 
+#### Business question no.3, 4 & 5
 
 
 
