@@ -7,9 +7,9 @@
 - [Business Questions](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions)
 - [Data Cleaning](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-cleaning)
 - [EDA-Correlation](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---correlation)
-- [EDA-Statistic](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---statistic)
+- [EDA-Statistic and Data Distribution](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---statistic)
 - [Business Question no.1-2]( https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no1-2)
-
+- [Business Question no.3, 4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no3-4--5)
 
 ## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
@@ -463,17 +463,134 @@ group1
 ![BQ1-2](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ1-2.png)
 
 
-****Interpretation :
+****Interpretation :****
 
-- "How did average response time differ between AI and human agents?"
+- " How did average response time differ between AI and human agents? "
    - Average response time handled by AI Chatbot differed significantly with human agent, the table above
 suggested the AI chatbot average rate lower than 1.6 minutes , contrast with human agent at over 6 minutes.
 
-- "How did customer sentiment vary between AI and human interactions?"
+- " How did customer sentiment vary between AI and human interactions? "
    - Customer sentiment unresolved and resolved inquiries handled by AI Chatbot averaged lower at 0.30 than Human agent at over 0.38.
 
 
 #### Business question no.3, 4 & 5
+---
+3. How did customer satisfaction differ between AI and human agents?
+4. Which query types took the longest time to handle for AI and human agents?
+5. Was faster service associated with higher customer satisfaction?
+
+***Identifying customer sentiment-satisfaction, response time on average by AI Chatbot and human agent.***
+````python
+group2 = df1.groupby(['handled_by','query_type']).agg({'customer_sentiment':'mean',
+                                                 'customer_satisfaction':'mean',
+                                                 'response_time_min':'mean'}).reset_index()
+group2
+````
+
+- Output :
+
+
+[BQ.3,4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ.3-4-5.png)
+
+
+****Interpretation :****
+
+- " How did customer satisfaction differ between AI and human agents? "
+   - It appeared that  customer satisfaction averaged relatively similar across query types, ranging 3.2 - 3.3
+regardless handled by AI Chatbot or human agent.
+
+- " Which query types took the longest time to handle for AI and human agents? "
+  - Billing question handled by AI Chatbot took the average time for 1.54 minutes,
+as well as the customer with billing question handled by human agent for 7.16 minutes on average.
+
+- " Was faster service associated with higher customer satisfaction? "
+  - The duration of both service was obviously insignificantly associated with average  customer satisfaction that was relatively rather similar between both,
+nevertheless the responsed duration of human agent , two - three times longer than AI chatbot. The answer was No.
+
+[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
+
+
+#### Business question no.6
+---
+****How often did AI and human agents require customer follow-ups?****
+*** Identifying interaction - volumes with or without follow-ups by AI chatbot and human agent.***
+````python
+np.round(pd.crosstab(df1['handled_by'],df1['follow_up_required'],normalize = 'index')*100,2)
+````
+
+- Output :
+
+
+![BQ6](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ.6.png)
+
+
+****Interpretation :****
+- Some customer inquiries needs follow-ups, the difference of  volume between AI Chatbot - human agent with and without
+follow ups roughly 61% , the volume that either AI chatbot and Human agent needed folloe ups was relatively similar at 19%.
+
+
+#### Business question no.7 - 8
+---
+
+7. How did average interaction costs differ between AI and human agents?
+8. Which service channel or device type was associated with longer response times?
+
+
+***Identifying customer sentiment,satisfaction and interaction cost grouped by handled by amd response time group.***
+````python
+group3 = df1.groupby(['handled_by','response_time_group']).agg({'customer_sentiment':'mean',
+                                                               'customer_satisfaction':'mean',
+                                                                'interaction_cost_usd':'mean'}).rename(columns={'customer_sentiment':'cst_sentiment',
+                                                                                                                'customer_satisfaction': 'cst_satisfaction',
+                                                                                                                'interaction_cost_usd':'cost_usd'}).reset_index('handled_by')
+
+group3
+````
+
+- Output :
+
+
+![BQ7](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ7.png)
+
+
+
+***Identifying maximal response time duration handled by AI chatbot.***
+````python
+max_AI = df1.loc[df1['handled_by'] == 'AI Chatbot','response_time_min'].max()
+max_AI
+````
+
+- Output :
+  - 4.02
+
+
+****Interpretation :****
+- Response_time in minutes group :
+     - Quick = 0.2 - 1.6 minutes
+     - Brief = 1.61 - 4.1 minutes
+     - Moderate = 4.2 - 8.6 minutes
+     - Extended = 8.61 - 13.09 minutes
+     - Intensive = 13.11 - 17.15 minutes
+ 
+  - Interactions handled by AI Chatbot recorded generated the longest response_time at 4.1 minutes ( brief response time
+group), contrast to human agent ranging the longest time between 8.6 - 17.15 minutes (extended and intensive response
+time group).
+It was substantially related to average interaction cost, interactions handled by AI chatbot spent average cost roughly
+at $3, over two times lower than human agent at around $6.5 - $7.
+
+
+****8. Which service channel or device type was associated with longer response times?****
+
+
+
+
+
+
+
+
+
+
+
 
 
 
