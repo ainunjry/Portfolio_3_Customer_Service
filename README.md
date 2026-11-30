@@ -52,7 +52,7 @@ The dataset was entitled customer_service_interactions.csv, retrived from www.ka
 ## Business Questions
 1. How did average response time differ between AI and human agents?
 2. How did customer sentiment vary between AI and human interactions?
-3. How did average response time differ between AI and human agents?
+3. How did customer satisfaction differ between AI and human agents?
 4. Which query types took the longest time to handle for AI and human agents?
 5. Was faster service associated with higher customer satisfaction?
 6. How often did AI and human agents require customer follow-ups?
@@ -410,6 +410,64 @@ df1['response_time_group'] = pd.cut(df1['response_time_min'],
                   labels = labels,
                   include_lowest = True)
 ````
+
+***Checking 'response_time_group' column , should it have missing values.***
+````python
+df1['response_time_group'].isna().sum()
+````
+- Output :
+  np.int64(0)
+
+***Creating function to check unique, minimal & maximal values for each category in response time group from response_time_min columns***
+
+````python
+def res_time(g):
+  x = df1.loc[df1['response_time_group'] == g,'response_time_min'].unique()
+  y = x.min()
+  z = x.max()
+  print(f'Unique values :{x}')
+  print()
+  print(f'min-{g} : {y}')
+  print()
+  print(f'max-{g} : {z}')
+````
+
+[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
+
+
+#### Business question no.1-2
+---
+
+****1. How did average response time differ between AI and human agents?****
+****2. How did customer sentiment vary between AI and human interactions?****
+
+***Identifying customer sentiment-satisfaction, response time on average, and number of interacions by AI,human agent, and resolution status.***
+
+````python
+group1 = df1.groupby(['handled_by','resolution_status']).agg(
+                                                              {'customer_sentiment':'mean',
+                                                               'customer_satisfaction':'mean',
+                                                               'response_time_min':'mean',
+                                                               'interaction_id':'count'}).rename(columns = {'customer_sentiment':'c_sentiment',
+                                                                                                              'customer_satisfaction':'c_satisfaction',
+                                                                                              'response_time_min':'response_minute'}).reset_index()
+group1
+````
+
+- Output :
+
+
+![BQ1-2](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ1-2.png)
+
+
+****Interpretation :
+
+- "How did average response time differ between AI and human agents?"
+- Average response time handled by AI Chatbot differed significantly with human agent, the table above
+suggested the AI chatbot average rate lower than 1.6 minutes , contrast with human agent at over 6 minutes.
+
+- "How did customer sentiment vary between AI and human interactions?"
+- Customer sentiment unresolved and resolved inquiries handled by AI Chatbot averaged lower at 0.30 than Human agent at over 0.38.
 
 
 
