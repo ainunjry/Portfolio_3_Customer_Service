@@ -481,41 +481,41 @@ suggested the AI chatbot average rate lower than 1.6 minutes , contrast with hum
    - Customer sentiment unresolved and resolved inquiries handled by AI Chatbot averaged lower at 0.30 than Human agent at over 0.38.
 
 
-#### Business question no. 3, 4 & 5
----
-3. How did customer satisfaction differ between AI and human agents?
-4. Which query types took the longest time to handle for AI and human agents?
-5. Was faster service associated with higher customer satisfaction?
-
-***Identifying customer sentiment-satisfaction, response time on average by AI Chatbot and human agent.***
-````python
-group2 = df1.groupby(['handled_by','query_type']).agg({'customer_sentiment':'mean',
-                                                 'customer_satisfaction':'mean',
-                                                 'response_time_min':'mean'}).reset_index()
-group2
-````
-
-- Output :
-
-
-![BQ.3,4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ.3-4-5.png)
-
-
-****Interpretation :****
-
-- " How did customer satisfaction differ between AI and human agents? "
-   - It appeared that  customer satisfaction averaged relatively similar across query types, ranging 3.2 - 3.3
-regardless handled by AI Chatbot or human agent.
-
-- " Which query types took the longest time to handle for AI and human agents? "
-  - Billing question handled by AI Chatbot took the average time for 1.54 minutes,
-as well as the customer with billing question handled by human agent for 7.16 minutes on average.
-
-- " Was faster service associated with higher customer satisfaction? "
-  - The duration of both service was obviously insignificantly associated with average  customer satisfaction that was relatively rather similar between both,
-nevertheless the responsed duration of human agent , two - three times longer than AI chatbot. The answer was No.
-
-[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
+	#### Business question no. 3, 4 & 5
+	---
+	3. How did customer satisfaction differ between AI and human agents?
+	4. Which query types took the longest time to handle for AI and human agents?
+	5. Was faster service associated with higher customer satisfaction?
+	
+	***Identifying customer sentiment-satisfaction, response time on average by AI Chatbot and human agent.***
+	````python
+	group2 = df1.groupby(['handled_by','query_type']).agg({'customer_sentiment':'mean',
+	                                                 'customer_satisfaction':'mean',
+	                                                 'response_time_min':'mean'}).reset_index()
+	group2
+	````
+	
+	- Output :
+	
+	
+	![BQ.3,4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/P_3_BQ.3-4-5.png)
+	
+	
+	****Interpretation :****
+	
+	- " How did customer satisfaction differ between AI and human agents? "
+	   - It appeared that  customer satisfaction averaged relatively similar across query types, ranging 3.2 - 3.3
+	regardless handled by AI Chatbot or human agent.
+	
+	- " Which query types took the longest time to handle for AI and human agents? "
+	  - Billing question handled by AI Chatbot took the average time for 1.54 minutes,
+	as well as the customer with billing question handled by human agent for 7.16 minutes on average.
+	
+	- " Was faster service associated with higher customer satisfaction? "
+	  - The duration of both service was obviously insignificantly associated with average  customer satisfaction that was relatively rather similar between both,
+	nevertheless the responsed duration of human agent , two - three times longer than AI chatbot. The answer was No.
+	
+	[Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
 
 
 #### Business question no.6
