@@ -13,6 +13,10 @@
 - [Business Question no.6](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no6)
 - [Business Question no.7-8](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-7---8)
 - [Business Question no.9-10](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions-no-9---10)
+- [SQL- Business questions No. 11, 12 & 13](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#sql--business-questions-no-11-12--13)
+- [Key Insights](
+- [Linitation](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#limitation)
+
 
 ## Business Understanding
 This dataset was designed to evaluate customer service performance and the effectiveness of AI chatbot interactions in addressing service limitations compared to human agents. The key performance indicators (KPIs) include customer sentiment, customer satisfaction, response time (measured in minutes), and interaction costs. These metrics are used to assess service performance across different query types, device types, and regions, as well as to examine whether customer interactions require follow-up support. This analysis uses multiple dimensions to assess :
@@ -709,7 +713,7 @@ ORDER BY b.Of_Interaction_by_Human DESC;
 ****Interpretation :****
 - The fourth column  from left: of_Interaction by AI (Total interaction volume handled by AI)
 - The first column  from right: of_Interaction by Human (Total interaction volume handled by Human)
-Password reset query type accounted for the highest unresolved interaction rate at 2.6%, meanwhile
+- Password reset query type accounted for the highest unresolved interaction rate at 2.6%, meanwhile
 it came to  interactions handled by human agent  were billing question and  account update at 1.9% for each.
 
 
@@ -828,6 +832,10 @@ FROM month1
 
 ****Interpretation :****
 - An average response-time growth taken by AI chatbot briefly improved in  March by 0.02 seconds before slowing down with duration by  0.01 - 0.02 seconds in following months. In contrast,  human agent, showed  faster average growth in  March and May by 0.19 - 0.20 seconds, though they also experienced more slowdown  by 0.25 and 0.28 seconds.
+
+
+#### Key Insights
+
 
 
 #### Limitation
