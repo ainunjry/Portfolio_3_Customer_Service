@@ -7,7 +7,7 @@
 - [Business Questions](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions)
 - [Data Cleaning](https://github.com/ainunjry/Portfolio_3_Customer_Service#data-cleaning)
 - [EDA-Correlation](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---correlation)
-- [EDA-Statistic and Data Distribution](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---statistic)
+- [EDA-Statistics and Data Distribution](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#exploratory-data-analysis---statistic)
 - [Business Question no. 1-2](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-1-2)
 - [Business Question no. 3, 4 & 5](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-3-4--5)
 - [Business Question no.6](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no6)
@@ -92,7 +92,7 @@ f = pd.DataFrame(df)
 df.head()
 ````
 
-***Dsplaying columns, data type, size and statistic.***
+***Dsplaying columns, data type, size and statistics.***
 ````python
 df.info()
 df.shape
@@ -162,9 +162,9 @@ It appeared strong correlation (r = 0,636) and weak evidence that they are signi
 
 [Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
 
-#### Exploratory Data Analysis - Statistic
+#### Exploratory Data Analysis - Statistics
 
-***Creating function to measure statistic.***
+***Creating function to measure statistics.***
 ````python
 def service(a,b):
   md = a[b].median()
@@ -176,7 +176,7 @@ def service(a,b):
   print(f'Median : {md}, \n Mean : {me}, \n Standard Deviasi : {std}, \n Skewness : {sk}, \n Coefficient of Variation : {cv}')
 ````
 
-***Displaying statistic : response_time_min column***
+***Displaying statistics : response_time_min column***
 ````python
 service(df1,'response_time_min')
 ````
