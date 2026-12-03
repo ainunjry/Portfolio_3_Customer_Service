@@ -72,6 +72,7 @@ The dataset was entitled customer_service_interactions.csv, retrived from www.ka
 10. Which query types should be prioritized for human intervention?
 11. Which query types had the highest unresolved interaction rates for AI and human agents?
 12. Did lower interaction costs correspond to higher resolution rates?
+13. How much response-time-in-minutes growth  that taken  by AI chatbot or human agent month over month?
 
 [Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
 
