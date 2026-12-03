@@ -15,7 +15,7 @@
 - [Business Question no.9-10](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions-no-9---10)
 - [SQL- Business questions No. 11, 12 & 13](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#sql--business-questions-no-11-12--13)
 - [Key Insight](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#key-insights)
-- [Scope & Boundaries](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#Scope & )
+- [Scope & Boundaries]
 
 
 ## Business Understanding
