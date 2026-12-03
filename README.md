@@ -836,15 +836,36 @@ FROM month1
 
 
 #### Key Insight
+- The dataset analysis confirms that AI chatbot outperformed human agent in key efficiency metrics,
+achieving 3 - 4 times shorter in average response time (in minutes) and cutting interaction-cost  nearly in half.
+While interactions handled by human agent yielded slightly higher customer setiment - averaging  0.09 -0.12 points.
+This variable had no significant relationship on overall customer satisfaction ratings, which hovered around
+3.2 - 3.3 points for both segments.
+Furthermore response-time growth had yet to demonstrate a meaningful divergence month-over-month, 
+remaining within a 17 -to-26 second margin.
+
+- A critical question arises : do these numbers definitely  prove 
+that AI can entirely replace human agent?
+To answer this, examining several key perspectives needed.
+
+- Customer service is about more than just delivering appropriate or standard responses.
+In navigating complex cases, emotionally charged customers, negotiations, critical decisions
+and high-stake complaints requires genuine empathy, active listening and ability to read the line
+for abiguous queries. These nuanced interpersonal skills remain a significant hurdle for current
+AI technology.
+
+- AI is undeniably essential for resolving, routine, technical and repetitive queries
+with speed and consistency.
+However customer service management in many organizations extends for 
+building trust, showing goodwill and safeguarding brand credibility, ensuring
+customers feel genuinely heard and valued.
+In essence, human agents remain indispensable when handling sensitive,
+emotional and urgent situations.
 
 
 
 #### Scope & Boundaries
-
-
-
-
-
+- Due to limitation in tableau version, I have provided visualization in GIF and MP4 format to ensure concice dashboard view.
 
 
 [Back to content](https://github.com/ainunjry/Portfolio_3_Customer_Service#content)
