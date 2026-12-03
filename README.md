@@ -14,8 +14,8 @@
 - [Business Question no.7-8](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-question-no-7---8)
 - [Business Question no.9-10](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#business-questions-no-9---10)
 - [SQL- Business questions No. 11, 12 & 13](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#sql--business-questions-no-11-12--13)
-- [Key Insights](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#key-insights)
-- [Linitation](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#limitation)
+- [Key Insight](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#key-insights)
+- [Scope & Boundaries](https://github.com/ainunjry/Portfolio_3_Customer_Service/blob/main/README.md#Scope & )
 
 
 ## Business Understanding
@@ -835,11 +835,11 @@ FROM month1
 - An average response-time growth taken by AI chatbot briefly improved in  March by 0.02 seconds before slowing down with duration by  0.01 - 0.02 seconds in following months. In contrast,  human agent, showed  faster average growth in  March and May by 0.19 - 0.20 seconds, though they also experienced more slowdown  by 0.25 and 0.28 seconds.
 
 
-#### Key Insights
+#### Key Insight
 
 
 
-#### Limitation
+#### Scope & Boundaries
 
 
 
